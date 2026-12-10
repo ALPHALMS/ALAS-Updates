@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "appId": "com.alphalab.managementsystem",
+  "productName": "ALPHA LAB MANAGEMENT SYSTEM",
+  "channel": "stable",
+  "version": "1.0.1",
+  "minSupportedVersion": "1.0.0",
+  "issuedAt": "2026-12-10T02:30:13.678Z",
+  "expiresAt": "2027-01-09T02:30:13.678Z",
+  "keyId": "alpha-prod-ed25519-2026-12-10-v1",
+  "targets": [
+    {
+      "platform": "win32",
+      "architecture": "x64",
+      "type": "nsis",
+      "url": "https://github.com/ALPHALMS/ALAS-Updates/releases/download/1.0.1/DentalLab-Setup-1.0.1.exe",
+      "size": 127427533,
+      "sha512": "5faabd0189d2d94c94436381f036e59047cda7dbfb7ccb31440fa5ecfa4b49a37221042c466840509eb5ec53e77f3ca19043658bfaf441b34e5e4e1b5c1c3e7e"
+    },
+    {
+      "platform": "win32",
+      "architecture": "x64",
+      "type": "portable",
+      "url": "https://github.com/ALPHALMS/ALAS-Updates/releases/download/1.0.1/DentalLab-Portable-1.0.1.exe",
+      "size": 127089392,
+      "sha512": "b5d8bf63e3251b6852d9f1f2be0a06b5ef400299be3ec4d61f7117022e13b66fb44ed99ea0abe540856aa8cc4953fc24c604a4e3cbde959f55797ab414afbb8f"
+    }
+  ],
+  "signature": "uJ2glZHztFG5iJDt6RtOlenpK42IhVj6ubt6wdVJJYlmg3Jsl+zYb+MZtLApb/rGIuBgtg/8nwrXRY1h5gXTDQ=="
+}
